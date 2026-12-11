@@ -41,3 +41,4 @@ build/
 # Local config
 *.local
 .env.local
+/.isymcp-duet
